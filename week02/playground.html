@@ -36,12 +36,23 @@ window.onerror = function(message) {
 // ===== จบตัวช่วย (อย่าลบส่วนบนนี้) =====
 
 // 👇 ลบโค้ดทดลองเก่า แล้ววางตัวอย่างใหม่ใต้บรรทัดนี้ 👇
-let x = 5;       // คำสั่งที่ 1: สร้างตัวแปร x เก็บค่า 5
-let y = 6;       // คำสั่งที่ 2: สร้างตัวแปร y เก็บค่า 6
-let z = x + y;   // คำสั่งที่ 3: บวก x กับ y แล้วเก็บใน z
-console.log(z);  // คำสั่งที่ 4: แสดงค่า z
+const fullName = "Chanit Sangklin";
+let age = 23;
 
-console.log("พร้อมทดลองแล้ว!");
+console.log(`สวัสดี ฉันชื่อ ${fullName} อายุ ${age} ปี ปีหน้าจะอายุ ${age + 1} ปี`);
+
+const getGrade = (score = 0) => {
+  if (score >= 80) return "A";
+  if (score >= 70) return "B";
+  if (score >= 60) return "C";
+  if (score >= 50) return "D";
+  return "F";
+};
+
+console.log(getGrade(85));
+console.log(getGrade(72));
+console.log(getGrade(44));
+console.log(getGrade());
 
 </script>
 
